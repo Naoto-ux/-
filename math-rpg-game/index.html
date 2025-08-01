@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>たしざん・ひきざんRPG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>たしざん・ひきざんRPG</h1>
+    <canvas id="gameCanvas" width="480" height="180"></canvas>
+
+    <div id="status">
+        <p id="playerHP">プレイヤーHP: 50</p>
+        <p id="monsterHP">モンスターHP: 50</p>
+    </div>
+
+    <div id="question"></div>
+    <input type="number" id="answerInput" placeholder="答えを入力" />
+    <button id="attackBtn">答える！</button>
+
+    <p id="result"></p>
+
+    <div id="continueButtons" style="display:none;">
+        <button id="continueBtn">コンテニュー</button>
+        <button id="quitBtn">終了する</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
